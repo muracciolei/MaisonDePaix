@@ -49,15 +49,15 @@ node tools/validate-content.mjs
 
 ## Deploy en GitHub Pages
 
-El repositorio publica la rama `main` desde la raíz (`/`). Para actualizar:
+El sitio se publica con GitHub Pages desde la raíz (`/`). Para actualizar, pusheá el mismo commit a `main` y a `gh-pages`:
 
 ```bash
 git add .
 git commit -m "Actualizar MaisonLingo"
-git push origin main
+git push origin main gh-pages
 ```
 
-GitHub Pages republica automáticamente en unos segundos. Si el sitio no responde, revisar en *Settings → Pages* que la fuente sea **Deploy from a branch → main → / (root)**.
+GitHub Pages republica automáticamente en unos segundos. Si el sitio no responde, revisar en *Settings → Pages* que la fuente sea **Deploy from a branch → gh-pages → / (root)** (o `main`, si preferís cambiar la configuración).
 
 ## Privacidad
 
